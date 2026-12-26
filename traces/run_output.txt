@@ -1,0 +1,24 @@
+{"ts": 1798272510.254, "event": "accounting", "used": 124, "reserve": 800, "free": 7076, "limit": 8000}
+{"ts": 1798272510.254, "event": "accounting", "used": 3024, "reserve": 800, "free": 4176, "limit": 8000}
+{"ts": 1798272510.254, "event": "budget_rejected", "message": "Request is 1824 tokens over budget"}
+{"ts": 1798272511.553, "event": "window", "kept": 10, "evicted": 10, "used": 7140, "first_kept": "turn 10", "system_kept": true}
+Evicted messages: 19
+Memo: My project code is ORION-42
+Trace: traces\task3_summary.json
+turns                   200
+context_length_errors   0
+other_failures          0
+evicted_messages        357
+eviction_events         179
+max_prompt_tokens       6362
+model_calls             379
+mode                    offline
+Eviction log: traces/task4_overflow.json
+MODE: offline stand-in (not a real LLM)
+question              truncation  summary
+project code          FAIL        PASS
+budget                FAIL        PASS
+deadline              FAIL        PASS
+favourite language    FAIL        PASS
+mentor                FAIL        PASS
+score                 0/5         5/5

@@ -1,0 +1,70 @@
+[
+ {
+  "ts": 1798272517.577,
+  "event": "retry",
+  "kind": "chat",
+  "attempt": 1,
+  "error": "timeout after 0.2s"
+ },
+ {
+  "ts": 1798272517.911,
+  "event": "retry",
+  "kind": "chat",
+  "attempt": 2,
+  "error": "timeout after 0.2s"
+ },
+ {
+  "ts": 1798272518.324,
+  "event": "retry",
+  "kind": "chat",
+  "attempt": 3,
+  "error": "timeout after 0.2s"
+ },
+ {
+  "ts": 1798272518.325,
+  "event": "retries_exhausted",
+  "kind": "chat"
+ },
+ {
+  "ts": 1798272518.325,
+  "event": "handled",
+  "type": "TransientError",
+  "message": "timeout after 0.2s"
+ },
+ {
+  "ts": 1798272518.326,
+  "event": "quarantined",
+  "kind": "chat",
+  "output": "'  '"
+ },
+ {
+  "ts": 1798272518.326,
+  "event": "handled",
+  "type": "InvalidOutput",
+  "message": "empty or non-text model output"
+ },
+ {
+  "ts": 1798272518.326,
+  "event": "budget_rejected",
+  "used": 9004,
+  "reserve": 800,
+  "limit": 8000
+ },
+ {
+  "ts": 1798272518.326,
+  "event": "handled",
+  "type": "ContextLengthError",
+  "message": "9004+800 > 8000"
+ },
+ {
+  "ts": 1798272518.326,
+  "event": "step_limit_reached",
+  "limit": 1000
+ },
+ {
+  "ts": 1798272518.326,
+  "event": "handled",
+  "type": "BudgetError",
+  "message": "Step limit reached"
+ }
+]

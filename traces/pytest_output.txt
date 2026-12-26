@@ -1,0 +1,22 @@
+============================= test session starts =============================
+platform win32 -- Python 3.15.2, pytest-8.3.5, pluggy-1.7.0 -- C:\Users\shant\Downloads\context-window\context-window\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\shant\Downloads\context-window\context-window
+configfile: pytest.ini
+plugins: anyio-4.16.0
+collecting ... collected 12 items
+
+tests/test_tasks.py::test_accounting_success PASSED                      [  8%]
+tests/test_tasks.py::test_accounting_over_budget PASSED                  [ 16%]
+tests/test_tasks.py::test_window_evicts_oldest_keeps_system PASSED       [ 25%]
+tests/test_tasks.py::test_window_oversized_latest_message PASSED         [ 33%]
+tests/test_tasks.py::test_summary_keeps_evicted_fact PASSED              [ 41%]
+tests/test_tasks.py::test_summary_failure_keeps_old_memo PASSED          [ 50%]
+tests/test_tasks.py::test_overflow_200_turns PASSED                      [ 58%]
+tests/test_tasks.py::test_overflow_without_manager_is_rejected PASSED    [ 66%]
+tests/test_tasks.py::test_quality_summary_beats_truncation PASSED        [ 75%]
+tests/test_tasks.py::test_quality_truncation_forgets PASSED              [ 83%]
+tests/test_tasks.py::test_retry_then_success PASSED                      [ 91%]
+tests/test_tasks.py::test_invalid_output_quarantined PASSED              [100%]
+
+============================= 12 passed in 0.22s ==============================

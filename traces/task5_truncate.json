@@ -1,0 +1,493 @@
+[
+ {
+  "ts": 1798272515.805,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 95,
+  "free": 7105,
+  "latency_ms": 0.1,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.805,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 135,
+  "free": 7065,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.805,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 173,
+  "free": 7027,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.805,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 219,
+  "free": 6981,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.805,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 252,
+  "free": 6948,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.805,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 651,
+  "free": 6549,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.805,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 1050,
+  "free": 6150,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.805,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 1449,
+  "free": 5751,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.805,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 1848,
+  "free": 5352,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.805,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 2247,
+  "free": 4953,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.805,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 2646,
+  "free": 4554,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.805,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 3045,
+  "free": 4155,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 3444,
+  "free": 3756,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 3843,
+  "free": 3357,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 4242,
+  "free": 2958,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 4642,
+  "free": 2558,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 5042,
+  "free": 2158,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 5442,
+  "free": 1758,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 5842,
+  "free": 1358,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6242,
+  "free": 958,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6642,
+  "free": 558,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 7042,
+  "free": 158,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 23,
+  "count": 11,
+  "first": "My project code is ORION-42."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6854,
+  "free": 346,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 24,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6855,
+  "free": 345,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 25,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6856,
+  "free": 344,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 26,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6857,
+  "free": 343,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 27,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6858,
+  "free": 342,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 28,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6859,
+  "free": 341,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 29,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6860,
+  "free": 340,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 30,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6861,
+  "free": 339,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 31,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6862,
+  "free": 338,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 32,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6863,
+  "free": 337,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 33,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6863,
+  "free": 337,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 34,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6863,
+  "free": 337,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "eviction",
+  "turn": 35,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272515.806,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6863,
+  "free": 337,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.807,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6901,
+  "free": 299,
+  "latency_ms": 0.27,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.807,
+  "event": "recall",
+  "topic": "project code",
+  "expected": "ORION-42",
+  "answer": "I don't know.",
+  "correct": false
+ },
+ {
+  "ts": 1798272515.807,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6895,
+  "free": 305,
+  "latency_ms": 0.19,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.807,
+  "event": "recall",
+  "topic": "budget",
+  "expected": "75000 rupees",
+  "answer": "I don't know.",
+  "correct": false
+ },
+ {
+  "ts": 1798272515.807,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6897,
+  "free": 303,
+  "latency_ms": 0.19,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.807,
+  "event": "recall",
+  "topic": "deadline",
+  "expected": "14 March",
+  "answer": "I don't know.",
+  "correct": false
+ },
+ {
+  "ts": 1798272515.808,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6907,
+  "free": 293,
+  "latency_ms": 0.21,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.808,
+  "event": "recall",
+  "topic": "favourite language",
+  "expected": "Python",
+  "answer": "I don't know.",
+  "correct": false
+ },
+ {
+  "ts": 1798272515.808,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6895,
+  "free": 305,
+  "latency_ms": 0.2,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272515.808,
+  "event": "recall",
+  "topic": "mentor",
+  "expected": "Priya",
+  "answer": "I don't know.",
+  "correct": false
+ }
+]

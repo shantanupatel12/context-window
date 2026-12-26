@@ -1,0 +1,23 @@
+[
+ {
+  "ts": 1798272510.254,
+  "event": "accounting",
+  "used": 124,
+  "reserve": 800,
+  "free": 7076,
+  "limit": 8000
+ },
+ {
+  "ts": 1798272510.254,
+  "event": "accounting",
+  "used": 3024,
+  "reserve": 800,
+  "free": 4176,
+  "limit": 8000
+ },
+ {
+  "ts": 1798272510.254,
+  "event": "budget_rejected",
+  "message": "Request is 1824 tokens over budget"
+ }
+]

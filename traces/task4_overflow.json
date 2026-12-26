@@ -1,0 +1,4678 @@
+[
+ {
+  "ts": 1798272514.347,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 308,
+  "free": 6892,
+  "latency_ms": 0.05,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.347,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 606,
+  "free": 6594,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.347,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 904,
+  "free": 6296,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.347,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 1202,
+  "free": 5998,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.347,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 1500,
+  "free": 5700,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.347,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 1798,
+  "free": 5402,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.347,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 2096,
+  "free": 5104,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.347,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 2394,
+  "free": 4806,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.347,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 2692,
+  "free": 4508,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.347,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 2990,
+  "free": 4210,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 3289,
+  "free": 3911,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 3588,
+  "free": 3612,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 3887,
+  "free": 3313,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 4186,
+  "free": 3014,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 4485,
+  "free": 2715,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 4784,
+  "free": 2416,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 5083,
+  "free": 2117,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 5382,
+  "free": 1818,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 5681,
+  "free": 1519,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 5980,
+  "free": 1220,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6279,
+  "free": 921,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "eviction",
+  "turn": 22,
+  "count": 1,
+  "first": "Turn 0: some conversation text some conv"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 452,
+  "free": 6948,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6332,
+  "free": 868,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "eviction",
+  "turn": 23,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 487,
+  "free": 6913,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6333,
+  "free": 867,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "eviction",
+  "turn": 24,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 487,
+  "free": 6913,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6334,
+  "free": 866,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "eviction",
+  "turn": 25,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 487,
+  "free": 6913,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6335,
+  "free": 865,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "eviction",
+  "turn": 26,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 487,
+  "free": 6913,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6336,
+  "free": 864,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "eviction",
+  "turn": 27,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 487,
+  "free": 6913,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6337,
+  "free": 863,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "eviction",
+  "turn": 28,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 487,
+  "free": 6913,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6338,
+  "free": 862,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "eviction",
+  "turn": 29,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 487,
+  "free": 6913,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6339,
+  "free": 861,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.348,
+  "event": "eviction",
+  "turn": 30,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 487,
+  "free": 6913,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6340,
+  "free": 860,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 31,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 487,
+  "free": 6913,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 32,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 33,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 34,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 35,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 36,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 37,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 38,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 39,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 40,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 41,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 42,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 43,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 44,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "eviction",
+  "turn": 45,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.349,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 46,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 47,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 48,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 49,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 50,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 51,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 52,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 53,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 54,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 55,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 56,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 57,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 58,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 59,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 60,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "eviction",
+  "turn": 61,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.35,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 62,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 63,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 64,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 65,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 66,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 67,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 68,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 69,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 70,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 71,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 72,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 73,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 74,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 75,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 76,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "eviction",
+  "turn": 77,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.351,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 78,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 79,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 80,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 81,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 82,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 83,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 84,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 85,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 86,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 87,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 88,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 89,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 90,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 91,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "eviction",
+  "turn": 92,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.352,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 93,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 94,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 95,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 96,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 97,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 98,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 99,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 100,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6341,
+  "free": 859,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 101,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6342,
+  "free": 858,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 102,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6343,
+  "free": 857,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 103,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6344,
+  "free": 856,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 104,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6345,
+  "free": 855,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 105,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6346,
+  "free": 854,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 106,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6347,
+  "free": 853,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 107,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6348,
+  "free": 852,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "eviction",
+  "turn": 108,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.353,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6349,
+  "free": 851,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 109,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6350,
+  "free": 850,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 110,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6351,
+  "free": 849,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 111,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6352,
+  "free": 848,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 112,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6353,
+  "free": 847,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 113,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6354,
+  "free": 846,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 114,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6355,
+  "free": 845,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 115,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6356,
+  "free": 844,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 116,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6357,
+  "free": 843,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 117,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6358,
+  "free": 842,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 118,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6359,
+  "free": 841,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 119,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6360,
+  "free": 840,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 120,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6361,
+  "free": 839,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 121,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 488,
+  "free": 6912,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 122,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 123,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "eviction",
+  "turn": 124,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.354,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 125,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 126,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 127,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 128,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 129,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 130,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 131,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 132,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 133,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 134,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 135,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 136,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 137,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 138,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 139,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.355,
+  "event": "eviction",
+  "turn": 140,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 141,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 142,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 143,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 144,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 145,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 146,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 147,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 148,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 149,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 150,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 151,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 152,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 153,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "eviction",
+  "turn": 154,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.356,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 155,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 156,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 157,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 158,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 159,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 160,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 161,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 162,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 163,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 164,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 165,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 166,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 167,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 168,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 169,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "eviction",
+  "turn": 170,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.357,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 171,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 172,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 173,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 174,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 175,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 176,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 177,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 178,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 179,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 180,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 181,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 182,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 183,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 184,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 185,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.358,
+  "event": "eviction",
+  "turn": 186,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 187,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 188,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 189,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 190,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 191,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 192,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 193,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 194,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 195,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 196,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 197,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 198,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "eviction",
+  "turn": 199,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.359,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.36,
+  "event": "eviction",
+  "turn": 200,
+  "count": 2,
+  "first": "Noted."
+ },
+ {
+  "ts": 1798272514.36,
+  "event": "model_call",
+  "kind": "summary",
+  "used": 489,
+  "free": 6911,
+  "latency_ms": 0.01,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.36,
+  "event": "model_call",
+  "kind": "chat",
+  "used": 6362,
+  "free": 838,
+  "latency_ms": 0.0,
+  "mode": "offline"
+ },
+ {
+  "ts": 1798272514.36,
+  "event": "result",
+  "turns": 200,
+  "context_length_errors": 0,
+  "other_failures": 0,
+  "evicted_messages": 357,
+  "eviction_events": 179,
+  "max_prompt_tokens": 6362,
+  "model_calls": 379,
+  "mode": "offline"
+ }
+]

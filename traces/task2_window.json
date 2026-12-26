@@ -1,0 +1,11 @@
+[
+ {
+  "ts": 1798272511.553,
+  "event": "window",
+  "kept": 10,
+  "evicted": 10,
+  "used": 7140,
+  "first_kept": "turn 10",
+  "system_kept": true
+ }
+]
